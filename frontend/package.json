@@ -9,7 +9,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "types": "tsc",
-    "lint": "eslint src --ignore-pattern \"src/legacy/**\" --fix",
+    "lint": "eslint src --ignore-pattern \"src/legacy/**\"",
     "lint:fix": "eslint src --ignore-pattern \"src/legacy/**\" --fix",
     "jest": "TZ=Europe/Paris node --experimental-vm-modules node_modules/jest/bin/jest.js",
     "jest:u": "npm run jest -- -u",
