@@ -85,7 +85,7 @@
     "array-move": "^4.0.0",
     "axios": "^1.21.0",
     "calendar-link": "^2.11.6",
-    "ckeditor5": "^49.0.1",
+    "ckeditor5": "^49.3.2",
     "date-fns": "^4.4.0",
     "i18next": "^26.5.12",
     "i18next-browser-languagedetector": "^8.2.4",
